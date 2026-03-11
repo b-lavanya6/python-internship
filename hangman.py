@@ -70,3 +70,4 @@ if wrong_guesses == max_wrong:
     print(f"\n{RED}😞 Game Over! You ran out of chances.")
     print(f"The correct word was: {secret_word.upper()}{RESET}")
     print("Better luck next time! 💪")
+
